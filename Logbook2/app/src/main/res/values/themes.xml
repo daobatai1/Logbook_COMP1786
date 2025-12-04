@@ -1,0 +1,12 @@
+<resources>
+
+    <style name="Theme.ViewImages" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:buttonStyle">@style/MyButtonStyle</item>
+    </style>
+
+    <style name="MyButtonStyle" parent="@android:style/Widget.Button">
+        <item name="android:padding">10dp</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Night/Dark mode. -->
+    <style name="Base.Theme.Logbook3" parent="Theme.Material3.DayNight">
+        <!--
+          Tương tự như file theme ban ngày, chúng ta cũng xóa bỏ ".NoActionBar" ở đây.
+        -->
+
+        <!-- Bạn có thể tùy chỉnh các màu sắc chính cho chế độ tối ở đây -->
+        <!-- Ví dụ:
+        <item name="colorPrimary">@color/my_dark_primary</item>
+        -->
+    </style>
+
+    <style name="Theme.Logbook3" parent="Base.Theme.Logbook3" />
+</resources>

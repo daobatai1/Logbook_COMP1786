@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Day/Light mode. -->
+    <style name="Base.Theme.Logbook3" parent="Theme.Material3.DayNight">
+        <!--
+          Thay đổi quan trọng nhất là ở dòng 'parent' ở trên.
+          Chúng ta đã xóa bỏ ".NoActionBar" để hệ thống tự động hiển thị Action Bar.
+        -->
+
+        <!-- Bạn có thể tùy chỉnh các màu sắc chính của ứng dụng ở đây -->
+        <!-- Ví dụ:
+        <item name="colorPrimary">@color/my_light_primary</item>
+        -->
+    </style>
+
+    <style name="Theme.Logbook3" parent="Base.Theme.Logbook3" />
+</resources>
